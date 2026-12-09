@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>格消 · 支持</title>
+<style>
+  :root { --bg:#0E1014; --panel:#171A21; --line:#252A35; --text:#E8EAF0; --dim:#8A90A0; --accent:#F3C53B; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+         font:16px/1.75 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:48px 24px 72px; }
+  .brand { font:700 14px/1 ui-monospace, "SF Mono", Menlo, monospace; letter-spacing:.18em; color:var(--accent); text-transform:uppercase; }
+  h1 { font-size:28px; line-height:1.25; margin:14px 0 6px; }
+  h2 { font-size:18px; margin:36px 0 10px; }
+  .meta { color:var(--dim); font-size:14px; margin:0 0 28px; }
+  a { color:var(--accent); }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:18px 20px; margin:22px 0; }
+  .card p { margin:0 0 8px; }
+  .card p:last-child { margin-bottom:0; }
+  ul { padding-left:20px; }
+  li { margin:6px 0; }
+  details { border-top:1px solid var(--line); padding:14px 0; }
+  details:last-of-type { border-bottom:1px solid var(--line); }
+  summary { cursor:pointer; font-weight:600; }
+  details p { color:var(--dim); margin:10px 0 0; }
+  footer { color:var(--dim); font-size:13px; margin-top:48px; display:flex; gap:16px; flex-wrap:wrap; }
+  nav { margin-bottom:32px; font-size:14px; }
+  nav a { margin-right:16px; text-decoration:none; }
+</style>
+</head>
+<body>
+<main>
+  <nav><a href="./index.html">格消</a><a href="./support.html">支持</a><a href="./privacy.html">隐私政策</a></nav>
+  <div class="brand">Gexiao</div>
+  <h1>格消 · 支持</h1>
+  <p class="meta">一屏、一拇指、一个数字。 · <a href="mailto:yren4416@gmail.com">yren4416@gmail.com</a></p>
+
+  <div class="card">
+    <p><strong>怎么玩：</strong>方块沿顶部滑轨左右移动，黄色高亮的列就是落点；点按棋盘任意位置落块。</p>
+    <p>方块上的数字，等于它所在<strong>这一行或这一列</strong>的方块总数时，它就消除。消除后上方方块下落，可能触发连锁；连锁越长，单块得分越高。</p>
+    <p>每落 8 块升一级，速度会变快，还会掉下没有数字的灰色废块。同一行或列每消一次，废块掉一层，层数掉光才碎。</p>
+  </div>
+
+  <h2>常见问题</h2>
+
+  <details>
+    <summary>最高分存在哪里？卸载后会丢吗？</summary>
+    <p>最高分、音效开关、是否看过教学都只保存在本机，不上传。卸载 App 会一起删除，无法恢复。</p>
+  </details>
+
+  <details>
+    <summary>为什么没有声音？</summary>
+    <p>先检查 iPhone 侧面的静音键，以及右下角的喇叭按钮是否被关掉。App 尊重系统静音键；音效是实时合成的，不依赖音频文件。</p>
+  </details>
+
+  <details>
+    <summary>怎么再看一次玩法说明？</summary>
+    <p>点右下角的 <strong>?</strong> 按钮，随时可以重看「怎么玩」。</p>
+  </details>
+
+  <details>
+    <summary>有广告、内购或者需要登录吗？</summary>
+    <p>1.0 没有广告，也没有内购，不需要登录，不联网，不收集任何数据。以后版本如果加入广告或「免广告」内购，会在更新说明和隐私政策里提前写清楚。</p>
+  </details>
+
+  <details>
+    <summary>支持哪些设备？</summary>
+    <p>iPhone，iOS 17 及以上；目前只做竖屏。</p>
+  </details>
+
+  <details>
+    <summary>遇到问题或有建议，怎么联系？</summary>
+    <p>发邮件到 <a href="mailto:yren4416@gmail.com">yren4416@gmail.com</a>，附上机型、iOS 版本和问题描述，会尽快回复。</p>
+  </details>
+
+  <h2>English</h2>
+  <p>For support, email <a href="mailto:yren4416@gmail.com">yren4416@gmail.com</a>. Gexiao is a one-thumb number puzzle: drop the sliding block into the highlighted column, and a block clears when its number equals the count of blocks in its row or column. Version 1.0 is fully offline, with no ads, no purchases, and no data collection.</p>
+
+  <footer>
+    <span>© 2026 Yang Ren</span>
+    <a href="./index.html">首页 / Home</a>
+    <a href="./privacy.html">隐私政策 / Privacy</a>
+  </footer>
+</main>
+</body>
+</html>
