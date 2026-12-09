@@ -25,16 +25,17 @@
   summary { cursor:pointer; font-weight:600; }
   details p { color:var(--dim); margin:10px 0 0; }
   footer { color:var(--dim); font-size:13px; margin-top:48px; display:flex; gap:16px; flex-wrap:wrap; }
-  nav { margin-bottom:32px; font-size:14px; }
-  nav a { margin-right:16px; text-decoration:none; }
+  nav { margin-bottom:32px; font-size:14px; display:flex; gap:16px; flex-wrap:wrap; align-items:center; }
+  nav a { text-decoration:none; }
+  nav .lang { margin-left:auto; }
 </style>
 </head>
 <body>
 <main>
-  <nav><a href="./index.html">格消</a><a href="./support.html">支持</a><a href="./privacy.html">隐私政策</a></nav>
-  <div class="brand">Gexiao</div>
-  <h1>格消 · 支持</h1>
-  <p class="meta">一屏、一拇指、一个数字。 · <a href="mailto:yren4416@gmail.com">yren4416@gmail.com</a></p>
+  <nav><a href="./index.html">格消</a><a href="./support.html">支持</a><a href="./privacy.html">隐私政策</a><a class="lang" href="./en/support.html">English</a></nav>
+  <div class="brand">Tally Seven · 格消</div>
+  <h1>格消（Tally Seven）· 支持</h1>
+  <p class="meta">一屏、一拇指、一个数字。 · <a href="mailto:yren4416@gmail.com">yren4416@gmail.com</a> · <a href="./en/support.html">English support</a></p>
 
   <div class="card">
     <p><strong>怎么玩：</strong>方块沿顶部滑轨左右移动，黄色高亮的列就是落点；点按棋盘任意位置落块。</p>
@@ -70,12 +71,14 @@
   </details>
 
   <details>
+    <summary>界面支持英文吗？</summary>
+    <p>支持。首页可在「跟随系统 / 中文 / English」之间切换；英文帮助页在 <a href="./en/support.html">这里</a>。</p>
+  </details>
+
+  <details>
     <summary>遇到问题或有建议，怎么联系？</summary>
     <p>发邮件到 <a href="mailto:yren4416@gmail.com">yren4416@gmail.com</a>，附上机型、iOS 版本和问题描述，会尽快回复。</p>
   </details>
-
-  <h2>English</h2>
-  <p>For support, email <a href="mailto:yren4416@gmail.com">yren4416@gmail.com</a>. Gexiao is a one-thumb number puzzle: drop the sliding block into the highlighted column, and a block clears when its number equals the count of blocks in its row or column. Version 1.0 is fully offline, with no ads, no purchases, and no data collection.</p>
 
   <footer>
     <span>© 2026 Yang Ren</span>
